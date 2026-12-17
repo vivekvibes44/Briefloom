@@ -1,8 +1,7 @@
 from logging.config import fileConfig
 
+import app.models  # noqa: F401
 from alembic import context
-
-import app.models  # noqa: E402, F401
 from app.db.base import Base
 from app.db.session import engine
 
